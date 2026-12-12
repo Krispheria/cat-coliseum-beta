@@ -24,4 +24,8 @@ La lista completa está en el juego, en Opciones → Controles.
 
 ## Si algo falla
 
-Cuenta qué hacías, en qué ronda y, si puedes, con una captura. Las partidas se guardan solo en tu ordenador; estas versiones no envían datos.
+Cuenta qué hacías, en qué ronda y, si puedes, con una captura.
+
+## Datos de las partidas
+
+Estas versiones de prueba **envían al desarrollador los datos de cada partida** al terminarla, para equilibrar el juego: rondas, elecciones de cartas, golpes recibidos, tiempos y cómo acabó. No se envía nada personal: ni nombre, ni correo, ni dirección IP; cada instalación se identifica con un código al azar. Tu progreso se guarda en tu ordenador.
